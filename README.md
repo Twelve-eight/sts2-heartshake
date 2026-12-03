@@ -4,7 +4,7 @@
 
 > **English**: Restores the Slay the Spire 1 Corrupt Heart heartbeat screen shake and sound (every 1.3333s) in the Act4Heart fight, plus an optional toggle to redirect Beat of Death self-damage to Osty while Osty is alive.
 
-- **Current Version**: `0.1.3`（rebuilt & verified against Slay the Spire 2 **`v0.114.0`**, `min_game_version: 0.109.0`）
+- **Current Version**: `0.1.3`（built & verified against Slay the Spire 2 **`v0.114.0`**; `min_game_version: 0.109.0` is retained from earlier releases and **has not been runtime-verified on pre-`0.114.0` hosts (`[U]`)** — players on older game builds should upgrade to `v0.114.0` if load issues occur）
 - **Steam Workshop**: [3799286717](https://steamcommunity.com/sharedfiles/filedetails/?id=3799286717)
 - **Dependencies**:
   - [BaseLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127) `>= 3.4.5`
